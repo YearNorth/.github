@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and ideas / Domande e idee
+    url: https://github.com/YearNorth
+    about: Open Discussions in the product's repository. / Apri le Discussions nel repository del prodotto.
+  - name: Guides and manuals / Guide e manuali
+    url: https://yearnorth.com/en/support
+    about: Guides, PDF manuals and the email address info@yearnorth.com. / Guide, manuali PDF e l'indirizzo info@yearnorth.com.
